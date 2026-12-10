@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website Biodata & Portofolio</title>
+    <style>
+        :root {
+            --biru-utama: #0d6efd;
+            --biru-gelap: #0a58ca;
+            --biru-muda: #e9f2ff;
+            --teks-gelap: #1f2937;
+            --teks-muted: #6b7280;
+            --abu-kartu: #f3f4f6;
+            --putih: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            color: var(--teks-gelap);
+            background-color: var(--putih);
+            line-height: 1.5;
+        }
+
+        .container {
+            max-width: 1140px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background-color: var(--biru-utama);
+            color: var(--putih);
+            padding: 14px 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .nav-inner {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .brand {
+            font-weight: bold;
+            font-size: 1.1rem;
+            color: var(--putih);
+            text-decoration: none;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 20px;
+        }
+
+        .nav-links a {
+            color: var(--putih);
+            text-decoration: none;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        /* HERO / HEADER SECTION */
+        .hero {
+            padding: 40px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            align-items: center;
+            gap: 32px;
+        }
+
+        .hero-text {
+            text-align: center;
+            padding: 10px;
+        }
+
+        .hero-text h1 {
+            font-size: 1.75rem;
+            margin-bottom: 10px;
+            color: #111827;
+        }
+
+        .hero-text p {
+            color: var(--teks-muted);
+            font-size: 0.95rem;
+            margin-bottom: 18px;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            background-color: var(--biru-utama);
+            color: var(--putih);
+            text-decoration: none;
+            padding: 10px 18px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: bold;
+            transition: background-color 0.2s ease;
+        }
+
+        .btn-primary:hover {
+            background-color: var(--biru-gelap);
+        }
+
+        .hero-media {
+            background-color: #e5e7eb;
+            border-radius: 14px;
+            overflow: hidden;
+            aspect-ratio: 16 / 10;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .hero-media img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* ABOUT / BIODATA SECTION */
+        .section {
+            padding: 42px 0;
+            border-bottom: 1px solid #e5e7eb;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .section-header h2 {
+            color: var(--biru-utama);
+            font-size: 1.6rem;
+            margin-bottom: 6px;
+        }
+
+        .section-header p {
+            color: var(--teks-muted);
+            font-size: 0.9rem;
+        }
+
+        .biodata-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 14px;
+        }
+
+        .bio-card {
+            background-color: var(--abu-kartu);
+            padding: 14px 16px;
+            border-radius: 6px;
+            text-align: center;
+            font-size: 0.92rem;
+        }
+
+        .bio-label {
+            color: var(--biru-utama);
+            font-weight: bold;
+        }
+
+        .bio-value {
+            color: var(--teks-gelap);
+            margin-left: 4px;
+        }
+
+        /* PORTFOLIO SECTION */
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 18px;
+        }
+
+        .project-card {
+            background-color: #f9fafb;
+            border: 1px solid #e5e7eb;
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 14px;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(13, 110, 253, 0.12);
+        }
+
+        .project-thumb {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            background-color: #dbeafe;
+            overflow: hidden;
+            margin-bottom: 10px;
+        }
+
+        .project-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .project-title {
+            font-weight: bold;
+            font-size: 0.95rem;
+            color: #111827;
+            margin-bottom: 3px;
+        }
+
+        .project-desc {
+            font-size: 0.85rem;
+            color: var(--teks-muted);
+            padding: 0 10px;
+        }
+
+        /* FOOTER */
+        .footer {
+            background-color: var(--biru-utama);
+            color: var(--putih);
+            text-align: center;
+            padding: 12px 16px;
+            font-size: 0.85rem;
+        }
+
+        /* TABLET RESPONSIVE */
+        @media (max-width: 900px) {
+            .hero-grid {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .biodata-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+
+            .portfolio-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* MOBILE RESPONSIVE */
+        @media (max-width: 576px) {
+            .nav-inner {
+                flex-direction: column;
+                gap: 8px;
+            }
+
+            .nav-links {
+                gap: 14px;
+                font-size: 0.88rem;
+            }
+
+            .hero {
+                padding: 28px 0;
+            }
+
+            .hero-text h1 {
+                font-size: 1.4rem;
+            }
+
+            .biodata-grid,
+            .portfolio-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="container nav-inner">
+            <a href="#header" class="brand">Brand</a>
+            <div class="nav-links">
+                <a href="#header">Header</a>
+                <a href="#biodata">Biodata</a>
+                <a href="#portfolio">Portofolio</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HEADER -->
+    <header id="header" class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>Selamat Datang di Website Saya</h1>
+                <p>Ini adalah contoh header dengan dua kolom. Kolom kiri berisi teks seperti ini.</p>
+                <a href="#biodata" class="btn-primary">Pelajari Lebih Lanjut</a>
+            </div>
+            <div class="hero-media">
+                <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=900&q=80" alt="Foto Profil">
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT ME / BIODATA -->
+    <section id="biodata" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <p>A brief introduction about myself</p>
+            </div>
+
+            <div class="biodata-grid">
+                <div class="bio-card">
+                    <span class="bio-label">Full Name:</span>
+                    <span class="bio-value">Lintang Cahya Maharani</span>
+                </div>
+                <div class="bio-card">
+                    <span class="bio-label">Education:</span>
+                    <span class="bio-value">S1 Sistem Informasi</span>
+                </div>
+                <div class="bio-card">
+                    <span class="bio-label">Pekerjaan:</span>
+                    <span class="bio-value">Fresh Graduate / Web &amp; Data</span>
+                </div>
+                <div class="bio-card">
+                    <span class="bio-label">Contact:</span>
+                    <span class="bio-value">lintangcayy212@gmail.com</span>
+                </div>
+                <div class="bio-card">
+                    <span class="bio-label">Hobi:</span>
+                    <span class="bio-value">Membaca &amp; Memasak</span>
+                </div>
+                <div class="bio-card">
+                    <span class="bio-label">Alamat:</span>
+                    <span class="bio-value">Batang</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTOFOLIO -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Portofolio</h2>
+            </div>
+
+            <div class="portfolio-grid">
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" alt="Proyek 1">
+                    </div>
+                    <div class="project-title">Proyek 1</div>
+                    <p class="project-desc">Deskripsi proyek 1.</p>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" alt="Proyek 2">
+                    </div>
+                    <div class="project-title">Proyek 2</div>
+                    <p class="project-desc">Deskripsi proyek 2.</p>
+                </article>
+
+                <article class="project-card">
+                    <div class="project-thumb">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" alt="Proyek 3">
+                    </div>
+                    <div class="project-title">Proyek 3</div>
+                    <p class="project-desc">Deskripsi proyek 3.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        &copy; 2026 Lintang Cahya Maharani. All rights reserved.
+    </footer>
+
+</body>
+</html>
