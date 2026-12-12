@@ -445,15 +445,18 @@
             .avatar-ring {
                 width: 186px;
                 height: 186px;
+                margin-top: 28px;
             }
 
             .avatar-base {
                 width: 180px;
                 height: 214px;
-                clip-path: inset(30px 0 0 0 round 0 0 92px 92px);
+                bottom: 2px;
+                clip-path: circle(88px at 50% 124px);
             }
 
             .avatar-ring:hover .avatar-base {
+                transform: translateX(-50%) translateY(-8px) scale(1.04);
                 clip-path: inset(0 0 0 0 round 92px 92px 92px 92px);
             }
 
@@ -780,7 +783,7 @@
                             <div>
                                 <div class="project-meta-row">
                                     <span class="small fw-semibold text-gold">UI/UX Prototype</span>
-                                    <span class="project-badge">Tugas Kelompok</span>
+                                    <span class="project-badge">Project Akhir</span>
                                 </div>
                                 <div class="project-card-title">Prototipe Antarmuka Aplikasi Food Waste</div>
                                 <p class="small text-muted-ed mb-0">Perancangan alur pengguna dan prototipe antarmuka aplikasi pengurangan food waste.</p>
