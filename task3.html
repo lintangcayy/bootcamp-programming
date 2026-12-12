@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lintang Cahya Maharani — Personal Website</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <style>
+        :root {
+            --accent: #f97316;
+            --accent-hover: #ea580c;
+            --accent-soft: #ffedd5;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: #111827;
+            background-color: #ffffff;
+        }
+
+        .text-accent {
+            color: var(--accent) !important;
+        }
+
+        .btn-accent {
+            background-color: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+            font-weight: 600;
+        }
+
+        .btn-accent:hover,
+        .btn-accent:focus {
+            background-color: var(--accent-hover);
+            border-color: var(--accent-hover);
+            color: #ffffff;
+        }
+
+        .btn-outline-filter {
+            border: 1px solid #e5e7eb;
+            background-color: #f9fafb;
+            color: #374151;
+            font-weight: 500;
+        }
+
+        .btn-outline-filter.active,
+        .btn-outline-filter:hover {
+            background-color: var(--accent);
+            border-color: var(--accent);
+            color: #ffffff;
+        }
+
+        /* Photo Ring ala Mockup */
+        .photo-ring {
+            width: 280px;
+            height: 280px;
+            border-radius: 50%;
+            border: 1.5px solid #cbd5e1;
+            padding: 10px;
+            margin: 0 auto;
+        }
+
+        .photo-ring img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+        }
+
+        @media (max-width: 576px) {
+            .photo-ring {
+                width: 220px;
+                height: 220px;
+            }
+        }
+
+        /* About Icon Box */
+        .about-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 10px;
+            background-color: var(--accent-soft);
+            color: var(--accent);
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        /* Project Card */
+        .project-card {
+            border: 1px solid #e5e7eb;
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 24px rgba(17, 24, 39, 0.08);
+        }
+
+        .project-card img {
+            aspect-ratio: 16 / 10;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- NAVBAR RESPONSIVE -->
+    <nav class="navbar navbar-expand-lg bg-white border-bottom sticky-top py-3">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#home">
+                lintangcayy<span class="text-accent">.</span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNavbar">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-lg-3 text-center">
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link fw-medium" href="#contact">Contact</a></li>
+                </ul>
+                <div class="text-center">
+                    <button type="button" class="btn btn-accent btn-sm px-3 py-2" data-bs-toggle="modal" data-bs-target="#cvModal">
+                        Profil &amp; CV
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header id="home" class="py-5 border-bottom">
+        <div class="container py-lg-3">
+            <div class="row align-items-center g-4">
+                <div class="col-lg-7 text-center text-lg-start order-2 order-lg-1">
+                    <p class="mb-1 text-secondary fw-medium">Hi, I am</p>
+                    <h2 class="h4 fw-bold text-accent mb-1">Lintang Cahya Maharani</h2>
+                    <h1 class="display-5 fw-bold mb-3">Web &amp; System<br>Builder</h1>
+                    <p class="text-secondary mb-4 mx-auto mx-lg-0" style="max-width: 500px;">
+                        Lulusan Sistem Informasi yang mengerjakan pengembangan antarmuka web responsif, perancangan sistem informasi, dan pengolahan data.
+                    </p>
+                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start gap-3 flex-wrap">
+                        <button type="button" class="btn btn-accent px-4 py-2" data-bs-toggle="modal" data-bs-target="#hireModal">
+                            Hire Me
+                        </button>
+                        <div class="d-flex gap-2">
+                            <a href="mailto:lintangcayy212@gmail.com" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="Email">
+                                <i class="bi bi-envelope"></i>
+                            </a>
+                            <a href="https://github.com/lintangcayy" target="_blank" rel="noopener" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="GitHub">
+                                <i class="bi bi-github"></i>
+                            </a>
+                            <a href="#projects" class="btn btn-outline-secondary btn-sm rounded-circle" aria-label="Projects">
+                                <i class="bi bi-folder2-open"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 text-center order-1 order-lg-2">
+                    <div class="photo-ring">
+                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=800&q=80" alt="Foto Profil Dummy">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT ME SECTION -->
+    <section id="about" class="py-5 border-bottom">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 560px;">
+                <h2 class="fw-bold mb-2">About Me</h2>
+                <p class="text-secondary small mb-0">
+                    Informasi singkat mengenai latar belakang pendidikan, keahlian dasar, domisili, dan kontak.
+                </p>
+            </div>
+
+            <div class="row g-3 g-md-4">
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 h-100">
+                        <div class="about-icon"><i class="bi bi-person-fill"></i></div>
+                        <div>
+                            <h3 class="h6 fw-bold mb-1">Full Name</h3>
+                            <p class="small text-secondary mb-0">Lintang Cahya Maharani</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 h-100">
+                        <div class="about-icon"><i class="bi bi-mortarboard-fill"></i></div>
+                        <div>
+                            <h3 class="h6 fw-bold mb-1">Education</h3>
+                            <p class="small text-secondary mb-0">S1 Sistem Informasi &amp; SMK RPL</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 h-100">
+                        <div class="about-icon"><i class="bi bi-briefcase-fill"></i></div>
+                        <div>
+                            <h3 class="h6 fw-bold mb-1">Pekerjaan</h3>
+                            <p class="small text-secondary mb-0">Fresh Graduate (Web &amp; System)</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="contact" class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 h-100">
+                        <div class="about-icon"><i class="bi bi-envelope-fill"></i></div>
+                        <div>
+                            <h3 class="h6 fw-bold mb-1">Contact</h3>
+                            <p class="small text-secondary mb-0">lintangcayy212@gmail.com</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 h-100">
+                        <div class="about-icon"><i class="bi bi-camera-fill"></i></div>
+                        <div>
+                            <h3 class="h6 fw-bold mb-1">Hobi</h3>
+                            <p class="small text-secondary mb-0">Membaca &amp; Memasak</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="d-flex align-items-start gap-3 p-3 bg-light rounded-3 h-100">
+                        <div class="about-icon"><i class="bi bi-geo-alt-fill"></i></div>
+                        <div>
+                            <h3 class="h6 fw-bold mb-1">Alamat</h3>
+                            <p class="small text-secondary mb-0">Batang</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MY PROJECTS SECTION -->
+    <section id="projects" class="py-5 border-bottom">
+        <div class="container">
+            <div class="text-center mx-auto mb-4" style="max-width: 560px;">
+                <h2 class="fw-bold mb-2">My Projects</h2>
+                <p class="text-secondary small mb-0">
+                    Klik tombol detail pada masing-masing kartu untuk melihat ringkasan proyek di dalam popup modal.
+                </p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="d-flex justify-content-center flex-wrap gap-2 mb-4">
+                <button type="button" class="btn btn-sm btn-outline-filter active" data-filter="all">All</button>
+                <button type="button" class="btn btn-sm btn-outline-filter" data-filter="web">Web Design</button>
+                <button type="button" class="btn btn-sm btn-outline-filter" data-filter="system">System Design</button>
+                <button type="button" class="btn btn-sm btn-outline-filter" data-filter="uiux">UI/UX Design</button>
+            </div>
+
+            <!-- Project Cards -->
+            <div class="row g-4" id="projectGrid">
+                <div class="col-12 col-md-6 col-lg-4 project-item" data-category="web">
+                    <div class="card project-card h-100">
+                        <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Dashboard Web Lazismu">
+                        <div class="card-body d-flex flex-column">
+                            <span class="small fw-bold text-accent mb-1">Web Design</span>
+                            <h3 class="h6 fw-bold">Dashboard Web Lazismu</h3>
+                            <p class="small text-secondary flex-grow-1">
+                                Pengembangan tampilan dan fitur dashboard berbasis web selama kegiatan magang.
+                            </p>
+                            <button type="button" class="btn btn-outline-dark btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#projectModal1">
+                                Lihat Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 project-item" data-category="system">
+                    <div class="card project-card h-100">
+                        <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="Sistem Informasi Optik B. Riski">
+                        <div class="card-body d-flex flex-column">
+                            <span class="small fw-bold text-accent mb-1">System Design</span>
+                            <h3 class="h6 fw-bold">Perancangan Sistem Informasi Penjualan</h3>
+                            <p class="small text-secondary flex-grow-1">
+                                Perancangan sistem informasi penjualan dan akuntansi terintegrasi (DFD, ERD, Mockup).
+                            </p>
+                            <button type="button" class="btn btn-outline-dark btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#projectModal2">
+                                Lihat Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4 project-item" data-category="uiux">
+                    <div class="card project-card h-100">
+                        <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" class="card-img-top" alt="UI/UX Food Waste">
+                        <div class="card-body d-flex flex-column">
+                            <span class="small fw-bold text-accent mb-1">UI/UX Design</span>
+                            <h3 class="h6 fw-bold">Aplikasi Food Waste</h3>
+                            <p class="small text-secondary flex-grow-1">
+                                Perancangan prototipe antarmuka aplikasi untuk membantu mengurangi sisa makanan.
+                            </p>
+                            <button type="button" class="btn btn-outline-dark btn-sm mt-2" data-bs-toggle="modal" data-bs-target="#projectModal3">
+                                Lihat Detail
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 text-center text-secondary small">
+        <div class="container">
+            &copy; 2026 Lintang Cahya Maharani. Built with Bootstrap 5.
+        </div>
+    </footer>
+
+    <!-- MODAL 1: HIRE ME / CONTACT -->
+    <div class="modal fade" id="hireModal" tabindex="-1" aria-labelledby="hireModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="hireModalLabel">Hubungi Lintang</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p class="small text-secondary">
+                        Silakan kirim pesan singkat atau hubungi langsung melalui kontak di bawah ini.
+                    </p>
+                    <form id="contactForm">
+                        <div class="mb-3">
+                            <label for="senderName" class="form-label small fw-semibold">Nama</label>
+                            <input type="text" class="form-control" id="senderName" placeholder="Nama Anda" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="senderEmail" class="form-label small fw-semibold">Email</label>
+                            <input type="email" class="form-control" id="senderEmail" placeholder="nama@email.com" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="senderMessage" class="form-label small fw-semibold">Pesan</label>
+                            <textarea class="form-control" id="senderMessage" rows="3" placeholder="Tulis pesan atau detail diskusi..." required></textarea>
+                        </div>
+                        <div id="formAlert" class="alert alert-success small py-2 d-none" role="alert">
+                            Terima kasih! Pesan berhasil disiapkan.
+                        </div>
+                        <button type="submit" class="btn btn-accent w-100">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL 2: RINGKASAN CV -->
+    <div class="modal fade" id="cvModal" tabindex="-1" aria-labelledby="cvModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold" id="cvModalLabel">Ringkasan Profil</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body small">
+                    <p class="mb-2"><strong>Pendidikan:</strong> S1 Sistem Informasi — Universitas Ahmad Dahlan &amp; SMK Rekayasa Perangkat Lunak</p>
+                    <p class="mb-2"><strong>Kemampuan Teknis:</strong> HTML, CSS, Bootstrap, JavaScript, React.js, Next.js, Laravel, PHP, MySQL, PostgreSQL, MongoDB, Figma, Python &amp; Excel</p>
+                    <p class="mb-0"><strong>Pengalaman:</strong> Magang Web Dashboard di Lazismu (3 bulan)</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary btn-sm" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PROJECT 1 -->
+    <div class="modal fade" id="projectModal1" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Dashboard Web Lazismu</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body small">
+                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded mb-3" alt="Dashboard Lazismu">
+                    <p class="mb-2"><strong>Kategori:</strong> Web Development (Magang)</p>
+                    <p class="mb-0 text-secondary">Mengembangkan antarmuka dan fitur dashboard berbasis web untuk membantu pengelolaan data operasional secara lebih terstruktur.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PROJECT 2 -->
+    <div class="modal fade" id="projectModal2" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">Sistem Informasi Optik B. Riski</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body small">
+                    <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded mb-3" alt="Optik B. Riski">
+                    <p class="mb-2"><strong>Kategori:</strong> System Analysis &amp; UI Design</p>
+                    <p class="mb-0 text-secondary">Merancang sistem informasi penjualan dan akuntansi terintegrasi melalui pemodelan DFD, ERD, serta pembuatan mockup antarmuka pengguna.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MODAL PROJECT 3 -->
+    <div class="modal fade" id="projectModal3" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title fw-bold">UI/UX Aplikasi Food Waste</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body small">
+                    <img src="https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&fit=crop&w=800&q=80" class="img-fluid rounded mb-3" alt="UI/UX Food Waste">
+                    <p class="mb-2"><strong>Kategori:</strong> UI/UX Prototyping (Figma)</p>
+                    <p class="mb-0 text-secondary">Menyusun alur pengguna dan desain layar interaktif untuk mendukung pemanfaatan dan pengurangan limbah makanan.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+        // Filter kategori proyek sederhana
+        const filterButtons = document.querySelectorAll('[data-filter]');
+        const projectItems = document.querySelectorAll('.project-item');
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const category = btn.getAttribute('data-filter');
+                projectItems.forEach((item) => {
+                    if (category === 'all' || item.getAttribute('data-category') === category) {
+                        item.classList.remove('d-none');
+                    } else {
+                        item.classList.add('d-none');
+                    }
+                });
+            });
+        });
+
+        // Simulasi notifikasi form pada Modal Hire Me
+        const contactForm = document.getElementById('contactForm');
+        const formAlert = document.getElementById('formAlert');
+        contactForm.addEventListener('submit', (e) => {
+            e.preventDefault();
+            formAlert.classList.remove('d-none');
+            contactForm.reset();
+        });
+    </script>
+</body>
+</html>
