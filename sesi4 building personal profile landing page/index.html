@@ -1,0 +1,1255 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio &amp; Biodata - Lintang Cahya Maharani</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --plum: #3b1d36;
+            --plum-dark: #251022;
+            --ivory: #faf7f2;
+            --ivory-alt: #f3ede2;
+            --line: #e4d8e1;
+            --gold: #b0895a;
+            --ink: #211720;
+            --muted: #625560;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'DM Sans', 'Segoe UI', Arial, sans-serif;
+            color: var(--ink);
+            background-color: #ffffff;
+            overflow-x: hidden;
+        }
+
+        .font-editorial {
+            font-family: 'Playfair Display', Georgia, serif;
+        }
+
+        /* SCROLL PROGRESS */
+        .scroll-progress-wrap {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: transparent;
+            z-index: 1050;
+            pointer-events: none;
+        }
+
+        .scroll-progress-bar {
+            width: 100%;
+            height: 100%;
+            background-color: var(--gold);
+            transform: scaleX(0);
+            transform-origin: left center;
+        }
+
+        /* NAVBAR */
+        .navbar-ed {
+            background-color: rgba(255, 255, 255, 0.96);
+            border-bottom: 1px solid var(--line);
+        }
+
+        .navbar-ed .nav-link {
+            color: var(--muted);
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: color 0.2s ease;
+        }
+
+        .navbar-ed .nav-link:hover,
+        .navbar-ed .nav-link:focus {
+            color: var(--plum);
+        }
+
+        /* WARNA & TOMBOL */
+        .text-plum {
+            color: var(--plum) !important;
+        }
+
+        .text-gold {
+            color: var(--gold) !important;
+        }
+
+        .text-muted-ed {
+            color: var(--muted) !important;
+        }
+
+        .ed-rule {
+            width: 56px;
+            height: 2px;
+            background-color: var(--gold);
+            transform-origin: left center;
+        }
+
+        .btn-plum {
+            background-color: var(--plum);
+            border-color: var(--plum);
+            color: #ffffff;
+            border-radius: 4px;
+        }
+
+        .btn-plum:hover,
+        .btn-plum:focus {
+            background-color: var(--plum-dark);
+            border-color: var(--plum-dark);
+            color: #ffffff;
+        }
+
+        .btn-outline-ed {
+            background-color: transparent;
+            border-color: var(--line);
+            color: var(--ink);
+            border-radius: 4px;
+        }
+
+        .btn-outline-ed:hover,
+        .btn-outline-ed.active {
+            background-color: var(--plum);
+            border-color: var(--plum);
+            color: #ffffff;
+        }
+
+        /* HERO EDITORIAL */
+        .hero-ed {
+            background-color: var(--ivory);
+            border-bottom: 1px solid var(--line);
+            padding: 88px 0;
+        }
+
+        .hero-title {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(2.5rem, 5vw, 3.85rem);
+            font-weight: 700;
+            line-height: 1.06;
+            letter-spacing: -0.015em;
+            color: var(--plum);
+        }
+
+        /* AVATAR 1 FOTO POP-UP KE ATAS KELUAR LINGKARAN SAAT HOVER */
+        .avatar-ring {
+            position: relative;
+            width: 244px;
+            height: 244px;
+            margin: 34px auto 0;
+            cursor: pointer;
+        }
+
+        .avatar-circle-bg {
+            position: absolute;
+            inset: 0;
+            border-radius: 50%;
+            border: 2px solid var(--plum);
+            background-color: #ffffff;
+            box-shadow: 0 0 0 5px #ffffff;
+            z-index: 1;
+        }
+
+        .avatar-base {
+            position: absolute;
+            left: 50%;
+            bottom: 2px;
+            width: 236px;
+            height: 278px;
+            object-fit: cover;
+            object-position: center 12%;
+            transform: translateX(-50%) translateY(0) scale(1);
+            transform-origin: center bottom;
+            clip-path: circle(118px at 50% 158px);
+            transition: transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), clip-path 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+            z-index: 2;
+            pointer-events: none;
+        }
+
+        .avatar-ring:hover .avatar-base {
+            transform: translateX(-50%) translateY(-10px) scale(1.04);
+            clip-path: inset(0 0 0 0 round 120px 120px 120px 120px);
+        }
+
+        /* SECTIONS */
+        .section-ed {
+            padding: 84px 0;
+            border-bottom: 1px solid var(--line);
+        }
+
+        .section-ivory {
+            background-color: var(--ivory);
+        }
+
+        .section-heading {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: clamp(2rem, 3.4vw, 2.65rem);
+            font-weight: 700;
+            color: var(--plum);
+            line-height: 1.12;
+        }
+
+        /* EDITORIAL BIO & TIMELINE INDEX */
+        .bio-index-row {
+            border-top: 1px solid var(--line);
+            padding: 18px 8px;
+            transition: border-color 0.25s ease, padding-left 0.25s ease;
+        }
+
+        .bio-index-row:last-child {
+            border-bottom: 1px solid var(--line);
+        }
+
+        .bio-index-row:hover {
+            border-top-color: var(--gold);
+            padding-left: 14px;
+        }
+
+        .bio-num {
+            font-family: 'Playfair Display', Georgia, serif;
+            font-size: 1.25rem;
+            font-weight: 700;
+            color: var(--gold);
+            min-width: 34px;
+        }
+
+        /* SKILLS EDITORIAL */
+        .skill-group-box {
+            background-color: #ffffff;
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 20px;
+            height: 100%;
+        }
+
+        .skill-tag {
+            display: inline-block;
+            font-size: 0.8rem;
+            font-weight: 500;
+            color: var(--ink);
+            background-color: var(--ivory);
+            border: 1px solid var(--line);
+            border-radius: 4px;
+            padding: 4px 10px;
+        }
+
+        /* PROJECT ARCHIVE CARDS */
+        .project-ed-card {
+            background-color: #ffffff;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            overflow: hidden;
+            cursor: pointer;
+            transition: border-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+        }
+
+        .project-ed-card:hover {
+            border-color: var(--plum);
+            transform: translateY(-4px);
+            box-shadow: 0 12px 24px rgba(59, 29, 54, 0.08);
+        }
+
+        .project-thumb {
+            position: relative;
+            height: 225px;
+            background-color: var(--ivory-alt);
+            border-bottom: 1px solid var(--line);
+            overflow: hidden;
+            padding: 8px;
+        }
+
+        .project-thumb img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 4px;
+            display: block;
+            transition: transform 0.4s ease;
+        }
+
+        .project-ed-card:hover .project-thumb img {
+            transform: scale(1.02);
+        }
+
+        .project-thumb--mobile-pair {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 6px;
+            padding: 8px;
+            background-color: var(--ivory-alt);
+        }
+
+        .project-thumb--mobile-pair img {
+            border-radius: 5px;
+            border: 1px solid var(--line);
+            object-fit: cover;
+            object-position: center 15%;
+        }
+
+        .project-photo-count {
+            position: absolute;
+            right: 10px;
+            bottom: 10px;
+            background-color: rgba(37, 16, 34, 0.84);
+            color: #ffffff;
+            border: 1px solid rgba(255, 255, 255, 0.22);
+            border-radius: 999px;
+            padding: 3px 9px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            backdrop-filter: blur(4px);
+            z-index: 2;
+        }
+
+        .project-meta-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .project-badge {
+            font-size: 0.72rem;
+            font-weight: 600;
+            color: var(--plum);
+            background-color: var(--ivory);
+            border: 1px solid var(--line);
+            border-radius: 999px;
+            padding: 2px 9px;
+            white-space: nowrap;
+        }
+
+        .project-card-body {
+            padding: 18px 20px 20px;
+        }
+
+        .project-card-title {
+            font-size: 1rem;
+            font-weight: 700;
+            color: var(--ink);
+            line-height: 1.35;
+            margin-bottom: 6px;
+        }
+
+        .project-read-more {
+            font-size: 0.82rem;
+            font-weight: 600;
+            color: var(--plum);
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 14px;
+            padding-top: 12px;
+            border-top: 1px solid var(--ivory-alt);
+            transition: color 0.2s ease, gap 0.2s ease;
+        }
+
+        .project-ed-card:hover .project-read-more {
+            color: var(--gold);
+            gap: 8px;
+        }
+
+        /* MODAL DETAIL PROYEK */
+        #projectModal .modal-dialog {
+            max-width: 720px;
+        }
+
+        .modal-carousel-wrap {
+            position: relative;
+            border: 1px solid var(--line);
+            border-radius: 8px;
+            overflow: hidden;
+            background-color: var(--ivory-alt);
+            padding: 8px;
+        }
+
+        .modal-carousel-img {
+            width: 100%;
+            height: 310px;
+            object-fit: contain;
+            border-radius: 4px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .carousel-arrow-btn {
+            width: 38px;
+            height: 38px;
+            border-radius: 50%;
+            background-color: rgba(37, 16, 34, 0.78);
+            color: #ffffff;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            transition: background-color 0.2s ease, transform 0.2s ease;
+        }
+
+        .carousel-arrow-btn:hover {
+            background-color: var(--plum);
+        }
+
+        .modal-detail-grid {
+            display: grid;
+            gap: 10px;
+            margin-top: 16px;
+        }
+
+        .modal-detail-card {
+            background-color: var(--ivory);
+            border: 1px solid var(--line);
+            border-radius: 6px;
+            padding: 12px 14px;
+        }
+
+        .modal-detail-label {
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.06em;
+            color: var(--plum);
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .modal-detail-label i {
+            color: var(--gold);
+        }
+
+        .modal-tools-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 4px;
+        }
+
+        .modal-tool-chip {
+            font-size: 0.76rem;
+            font-weight: 500;
+            color: var(--ink);
+            background-color: #ffffff;
+            border: 1px solid var(--line);
+            border-radius: 4px;
+            padding: 3px 9px;
+        }
+
+       /* CONTACT 4 KOLOM EDITORIAL */
+        .contact-col-box {
+            border-top: 1px solid var(--line);
+            border-bottom: 1px solid var(--line);
+            padding: 20px 16px;
+            height: 100%;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: border-color 0.25s ease;
+        }
+
+        .contact-col-box:hover {
+            border-top-color: var(--gold);
+            border-bottom-color: var(--gold);
+        }
+
+        .contact-label {
+            font-size: 0.85rem;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+
+        .contact-value {
+            font-size: 0.95rem;
+            font-weight: 700;
+            color: var(--ink);
+            margin-bottom: 18px;
+            word-break: break-word;
+        }
+
+        .modal-header,
+        .modal-footer {
+            background-color: var(--ivory);
+            border-color: var(--line);
+        }
+
+         @media (max-width: 576px) {
+            .hero-ed,
+            .section-ed {
+                padding: 58px 0;
+            }
+
+            .avatar-ring {
+                width: 186px;
+                height: 186px;
+                margin-top: 28px;
+            }
+
+            .avatar-base {
+                width: 180px;
+                height: 214px;
+                bottom: 2px;
+                clip-path: circle(88px at 50% 124px);
+            }
+
+            .avatar-ring:hover .avatar-base {
+                transform: translateX(-50%) translateY(-8px) scale(1.04);
+                clip-path: inset(0 0 0 0 round 92px 92px 92px 92px);
+            }
+
+            .modal-carousel-img {
+                height: 240px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- SCROLL PROGRESS -->
+    <div class="scroll-progress-wrap">
+        <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+    </div>
+
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-light navbar-ed sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold font-editorial fs-4 text-plum" href="#home">
+                Portfolio<span class="text-gold">.</span>
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu"
+                aria-controls="navMenu" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navMenu">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About Me</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item mt-2 mt-lg-0">
+                        <a href="https://wa.me/6285174268394?text=Halo%20Lintang%2C%20saya%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi."
+                           target="_blank" rel="noopener"
+                           class="btn btn-plum btn-sm px-3 py-2 fw-medium action-btn">
+                            Hubungi Saya
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <header id="home" class="hero-ed">
+        <div class="container">
+            <div class="row align-items-center gy-5">
+                <div class="col-lg-7">
+                    <p class="text-uppercase small fw-semibold text-gold mb-2 hero-anim" style="letter-spacing: 0.14em;">
+                        Personal Archive &bull; Fresh Graduate
+                    </p>
+                    <h1 class="hero-title mb-3 hero-anim">Lintang Cahya Maharani</h1>
+                    <div class="ed-rule mb-3 hero-anim"></div>
+                    <p class="fw-medium text-plum mb-2 hero-anim">S1 Sistem Informasi &bull; Universitas Ahmad Dahlan</p>
+                    <p class="text-muted-ed mb-4 hero-anim" style="max-width: 520px;">
+                        Ruang dokumentasi proyek dan catatan belajar pengembangan web, perancangan sistem, serta pengolahan data.
+                    </p>
+                    <div class="d-flex flex-wrap gap-2 hero-anim">
+                        <a href="#projects" class="btn btn-plum px-4 py-2 fw-medium action-btn">Lihat Karya</a>
+                        <a href="https://wa.me/6285174268394?text=Halo%20Lintang%2C%20saya%20tertarik%20terhubung%20terkait%20kesempatan%20kerja%20atau%20kolaborasi."
+                           target="_blank" rel="noopener"
+                           class="btn btn-outline-ed px-4 py-2 fw-medium action-btn">
+                            Hubungi Saya
+                        </a>
+                    </div>
+                </div>
+
+                <div class="col-lg-5 text-center">
+                    <div class="avatar-ring hero-avatar">
+                        <div class="avatar-circle-bg"></div>
+                        <img src="images/profile.jpeg"
+                             class="avatar-base"
+                             onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&amp;fit=crop&amp;w=800&amp;q=80'"
+                             alt="Foto Profil Lintang Cahya Maharani">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ABOUT ME -->
+    <section id="about" class="section-ed bg-white">
+        <div class="container">
+            <div class="row gy-4 align-items-start">
+                <div class="col-lg-4 section-head">
+                    <p class="text-uppercase small fw-semibold text-gold mb-1" style="letter-spacing: 0.12em;">01 / Profile</p>
+                    <h2 class="section-heading mb-2">About Me</h2>
+                    <div class="ed-rule mb-3"></div>
+                    <p class="small text-muted-ed mb-0" style="line-height: 1.65;">
+                        Latar belakang pendidikan, pengalaman yang telah dijalani, minat bidang, serta arah tujuan saat ini.
+                    </p>
+                </div>
+
+                <div class="col-lg-8" id="bioGrid">
+                    <p class="text-muted-ed mb-3" style="line-height: 1.75;">
+                        Lulusan S1 Sistem Informasi dengan dasar kejuruan SMK Rekayasa Perangkat Lunak. Selama masa studi dan praktik, telah mengerjakan perancangan sistem untuk tugas akhir serta berkontribusi dalam pengembangan aplikasi web dan pengelolaan data selama magang.
+                    </p>
+                    <p class="text-muted-ed mb-4" style="line-height: 1.75;">
+                        Berdomisili di Batang dan memiliki minat pada perancangan alur sistem, pengembangan web, serta pengolahan data. Saat ini terbuka untuk peluang karier awal di bidang terkait maupun ruang diskusi dan kolaborasi profesional.
+                    </p>
+                    <blockquote class="border-start border-2 ps-3 small fst-italic text-plum mb-0" style="border-color: var(--gold) !important; line-height: 1.7;">
+                        “Mengutamakan alur kerja yang terstruktur, bertahap, dan berkelanjutan dalam setiap proses pembelajaran maupun pengembangan.”
+                    </blockquote>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EDUCATION -->
+    <section id="education" class="section-ed section-ivory">
+        <div class="container">
+            <div class="row gy-4 align-items-start">
+                <div class="col-lg-4 section-head">
+                    <p class="text-uppercase small fw-semibold text-gold mb-1" style="letter-spacing: 0.12em;">02 / Education</p>
+                    <h2 class="section-heading mb-2">Education</h2>
+                    <div class="ed-rule mb-3"></div>
+                    <p class="small text-muted-ed mb-0" style="line-height: 1.65;">
+                        Riwayat pendidikan formal yang membentuk dasar analisis sistem, pengembangan aplikasi, dan pengelolaan data.
+                    </p>
+                </div>
+
+                <div class="col-lg-8" id="eduGrid">
+                    <div class="bio-index-row bio-item d-flex flex-column flex-sm-row justify-content-between align-items-sm-baseline gap-2">
+                        <div class="d-flex align-items-baseline gap-3">
+                            <span class="bio-num">01</span>
+                            <div>
+                                <div class="fw-semibold small text-ink">S1 Sistem Informasi — Universitas Ahmad Dahlan</div>
+                                <div class="small text-muted-ed">Fokus pada analisis kebutuhan, perancangan alur serta basis data sistem informasi, dan pengolahan data.</div>
+                            </div>
+                        </div>
+                        <span class="small fw-semibold text-gold text-nowrap">2022 — 2026</span>
+                    </div>
+
+                    <div class="bio-index-row bio-item d-flex flex-column flex-sm-row justify-content-between align-items-sm-baseline gap-2">
+                        <div class="d-flex align-items-baseline gap-3">
+                            <span class="bio-num">02</span>
+                            <div>
+                                <div class="fw-semibold small text-ink">Rekayasa Perangkat Lunak — SMK Negeri 1 Kandeman</div>
+                                <div class="small text-muted-ed">Memperoleh dasar pemrograman, pengembangan aplikasi, serta pengelolaan basis data.</div>
+                            </div>
+                        </div>
+                        <span class="small fw-semibold text-gold text-nowrap">2019 — 2022</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS & TOOLS -->
+    <section id="skills" class="section-ed bg-white">
+        <div class="container">
+            <div class="mb-4 section-head">
+                <p class="text-uppercase small fw-semibold text-gold mb-1" style="letter-spacing: 0.12em;">03 / Capabilities</p>
+                <h2 class="section-heading mb-1">Skills &amp; Tools</h2>
+                <p class="small text-muted-ed mb-0">Keterampilan teknis serta tools yang digunakan dalam pengembangan aplikasi, analisis dan perancangan sistem, hingga pengolahan data.</p>
+            </div>
+
+            <div class="row g-4" id="skillsGrid">
+                <div class="col-md-4 skill-item">
+                    <div class="skill-group-box">
+                        <div class="small fw-semibold text-gold mb-1">Web &amp; Mobile</div>
+                        <h3 class="h6 fw-bold text-plum mb-3">Pengembangan Aplikasi</h3>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">HTML</span>
+                            <span class="skill-tag">CSS</span>
+                            <span class="skill-tag">C++</span>
+                            <span class="skill-tag">Bootstrap</span>
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">JavaScript</span>
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">React.js</span>
+                            <span class="skill-tag">Next.js</span>
+                            <span class="skill-tag">PHP</span>
+                            <span class="skill-tag">Laravel</span>
+                            <span class="skill-tag">Flutter</span>
+                            <span class="skill-tag">Android Native</span>
+                            <span class="skill-tag">API Integration</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 skill-item">
+                    <div class="skill-group-box">
+                        <div class="small fw-semibold text-gold mb-1">System, UI &amp; Database</div>
+                        <h3 class="h6 fw-bold text-plum mb-3">Analisis Sistem &amp; Basis Data</h3>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">MySQL</span>
+                            <span class="skill-tag">PostgreSQL</span>
+                            <span class="skill-tag">MongoDB</span>
+                            <span class="skill-tag">SSAD</span>
+                            <span class="skill-tag">Context Diagram</span>
+                            <span class="skill-tag">DFD</span>
+                            <span class="skill-tag">ERD</span>
+                            <span class="skill-tag">Figma</span>
+                            <span class="skill-tag">draw.io</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4 skill-item">
+                    <div class="skill-group-box">
+                        <div class="small fw-semibold text-gold mb-1">Data &amp; Workflow</div>
+                        <h3 class="h6 fw-bold text-plum mb-3">Pengolahan Data &amp; Dokumentasi</h3>
+                        <div class="d-flex flex-wrap gap-2">
+                            <span class="skill-tag">Python</span>
+                            <span class="skill-tag">Google Colab</span>
+                            <span class="skill-tag">Microsoft Excel</span>
+                            <span class="skill-tag">Git &amp; GitHub</span>
+                            <span class="skill-tag">Notion</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MY PROJECTS -->
+    <section id="projects" class="section-ed section-ivory">
+        <div class="container">
+            <div class="row gy-3 align-items-end mb-4 section-head">
+                <div class="col-lg-7">
+                    <p class="text-uppercase small fw-semibold text-gold mb-1" style="letter-spacing: 0.12em;">04 / Selected Works</p>
+                    <h2 class="section-heading mb-2">Projects</h2>
+                    <div class="ed-rule mb-3"></div>
+                    <p class="small text-muted-ed mb-0" style="max-width: 500px;">
+                        Ragam proyek yang dikerjakan selama studi maupun praktik, meliputi analisis dan perancangan sistem, pengembangan web, serta desain antarmuka.
+                    </p>
+                </div>
+                <div class="col-lg-5 d-flex flex-wrap gap-2 justify-content-lg-end" id="filterButtons">
+                    <button type="button" class="btn btn-outline-ed btn-sm px-3 active action-btn" data-filter="all">All</button>
+                    <button type="button" class="btn btn-outline-ed btn-sm px-3 action-btn" data-filter="System Design">System Design</button>
+                    <button type="button" class="btn btn-outline-ed btn-sm px-3 action-btn" data-filter="Web &amp; Data">Web &amp; Data</button>
+                    <button type="button" class="btn btn-outline-ed btn-sm px-3 action-btn" data-filter="UI/UX Prototype">UI/UX Prototype</button>
+                </div>
+            </div>
+
+            <div class="row g-4" id="projectList">
+                <!-- 1. SKRIPSI -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="System Design">
+                    <div class="project-ed-card h-100 d-flex flex-column"
+                         data-bs-toggle="modal" data-bs-target="#projectModal"
+                         data-title="Analisis &amp; Perancangan Sistem Informasi Penjualan Terintegrasi Antar Cabang"
+                         data-category="System Design"
+                         data-layout="desktop"
+                         data-context="Kebutuhan pemetaan alur transaksi dan pencatatan penjualan antarcabang agar informasi stok dan laporan penjualan tersinkronisasi dengan jelas."
+                         data-role="Menyusun analisis kebutuhan sistem secara menyeluruh, memodelkan alur proses bisnis dan aliran data menggunakan pendekatan terstruktur (SSAD), merancang struktur basis data, serta membuat rancangan antarmuka (UI mockup)."
+                         data-tools="SSAD, Context Diagram, DFD, ERD, Figma, draw.io"
+                         data-outcome="Dokumen perancangan sistem informasi terintegrasi lengkap beserta prototipe antarmuka yang telah diuji dan disempurnakan melalui sidang tugas akhir."
+                         data-imgs='[
+                             "images/optik-1.png",
+                             "images/optik-2.png"
+                         ]'>
+                        <div class="project-thumb">
+                            <img src="images/optik-1.png"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&amp;fit=crop&amp;w=800&amp;q=80'"
+                                 alt="Analisis dan Perancangan Sistem Informasi Penjualan Terintegrasi Antar Cabang Skripsi Optik B. Riski">
+                        </div>
+                        <div class="project-card-body d-flex flex-column flex-grow-1 justify-content-between">
+                            <div>
+                                <div class="project-meta-row">
+                                    <span class="small fw-semibold text-gold">System Design</span>
+                                    <span class="project-badge">Skripsi</span>
+                                </div>
+                                <div class="project-card-title">Perancangan Sistem Penjualan Antar Cabang</div>
+                                <p class="small text-muted-ed mb-0">Perancangan sistem informasi penjualan antarcabang dengan pendekatan SSAD, DFD, ERD, dan UI mockup.</p>
+                            </div>
+                            <span class="project-read-more">Baca catatan proyek <i class="bi bi-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 2. MAGANG -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="Web &amp; Data">
+                    <div class="project-ed-card h-100 d-flex flex-column"
+                         data-bs-toggle="modal" data-bs-target="#projectModal"
+                         data-title="CRM Donatur &amp; Pengingat Otomatis WhatsApp API"
+                         data-category="Web &amp; Data"
+                         data-layout="desktop"
+                         data-context="Pengelolaan data donatur dan jadwal pengingat pembayaran/donasi masih memerlukan pemantauan manual sehingga berisiko terlewat dan kurang efisien."
+                         data-role="Berkolaborasi dalam tim untuk merancang antarmuka pengguna (UI), menyusun alur fitur sistem, serta membantu pengembangan dan integrasi basis data maupun WhatsApp API untuk fitur pengingat otomatis."
+                         data-tools="React.js, Next.js, JavaScript, TypeScript, CSS, PostgreSQL, WhatsApp API, Figma, Git &amp; GitHub"
+                         data-outcome="Aplikasi CRM berbasis web yang mendukung pencatatan data terstruktur dan pengiriman notifikasi pengingat otomatis melalui WhatsApp."
+                         data-imgs='[
+                             "images/lazismu-1.png",
+                             "images/lazismu-2.png",
+                             "images/lazismu-3.png"
+                         ]'>
+                        <div class="project-thumb">
+                            <img src="images/lazismu-1.png"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=800&amp;q=80'"
+                                 alt="Aplikasi CRM Berbasis Web Lazismu">
+                        </div>
+                        <div class="project-card-body d-flex flex-column flex-grow-1 justify-content-between">
+                            <div>
+                                <div class="project-meta-row">
+                                    <span class="small fw-semibold text-gold">Web &amp; Data</span>
+                                    <span class="project-badge">Magang</span>
+                                </div>
+                                <div class="project-card-title">CRM Donatur &amp; Pengingat Otomatis WhatsApp API</div>
+                                <p class="small text-muted-ed mb-0">Aplikasi CRM web untuk data donatur dan notifikasi pengingat otomatis via WhatsApp.</p>
+                            </div>
+                            <span class="project-read-more">Baca catatan proyek <i class="bi bi-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 3. TUGAS KELOMPOK (FOOD WASTE) -->
+                <div class="col-md-6 col-lg-4 project-item" data-category="UI/UX Prototype">
+                    <div class="project-ed-card h-100 d-flex flex-column"
+                         data-bs-toggle="modal" data-bs-target="#projectModal"
+                         data-title="UI/UX Prototype Aplikasi Food Waste"
+                         data-category="UI/UX Prototype"
+                         data-layout="mobile"
+                         data-context="Proyek perancangan antarmuka aplikasi mobile untuk membantu pengguna memantau dan mengurangi potensi sisa makanan secara lebih praktis."
+                         data-role="Merancang alur navigasi, tata letak layar mobile, serta komponen antarmuka interaktif secara kolaboratif bersama anggota kelompok."
+                         data-tools="Figma, Wireframing, UI Prototyping"
+                         data-outcome="Prototipe antarmuka aplikasi mobile yang siap didemonstrasikan dan dievaluasi untuk alur penggunaan sehari-hari."
+                         data-imgs='[
+                             "images/foodwaste-1.png",
+                             "images/foodwaste-2.png"
+                         ]'>
+                        <div class="project-thumb project-thumb--mobile-pair">
+                            <img src="images/foodwaste-1.png"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1507238691740-187a5b1d37b8?auto=format&amp;fit=crop&amp;w=800&amp;q=80'"
+                                 alt="Tampilan layar 1 Aplikasi Food Waste">
+                            <img src="images/foodwaste-2.png"
+                                 onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&amp;fit=crop&amp;w=800&amp;q=80'"
+                                 alt="Tampilan layar 2 Aplikasi Food Waste">
+                        </div>
+                        <div class="project-card-body d-flex flex-column flex-grow-1 justify-content-between">
+                            <div>
+                                <div class="project-meta-row">
+                                    <span class="small fw-semibold text-gold">UI/UX Prototype</span>
+                                    <span class="project-badge">Tugas Kelompok</span>
+                                </div>
+                                <div class="project-card-title">UI/UX Prototype Aplikasi Food Waste</div>
+                                <p class="small text-muted-ed mb-0">Perancangan prototipe antarmuka aplikasi mobile untuk mengurangi sisa makanan.</p>
+                            </div>
+                            <span class="project-read-more">Baca catatan proyek <i class="bi bi-arrow-right"></i></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-ed bg-white">
+        <div class="container">
+            <div class="mb-4 section-head">
+                <p class="text-uppercase small fw-semibold text-gold mb-1" style="letter-spacing: 0.12em;">
+                    05 / GET IN TOUCH
+                </p>
+                <h2 class="section-heading mb-2">Contact</h2>
+                <p class="small text-muted-ed mb-0">
+                    Terbuka untuk peluang karier, diskusi proyek, maupun kolaborasi profesional.
+                </p>
+            </div>
+
+            <div class="row g-3 g-lg-4" id="contactGrid">
+                <!-- Kolom 1: Email -->
+                <div class="col-12 col-sm-6 col-lg-3 contact-item">
+                    <div class="contact-col-box">
+                        <div>
+                            <div class="contact-label">Email</div>
+                            <div class="contact-value">lintangcayy212@gmail.com</div>
+                        </div>
+                        <div>
+                            <a href="mailto:lintangcayy212@gmail.com" class="btn btn-outline-ed btn-sm px-3 py-2 fw-medium">
+                                Kirim Email
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom 2: GitHub -->
+                <div class="col-12 col-sm-6 col-lg-3 contact-item">
+                    <div class="contact-col-box">
+                        <div>
+                            <div class="contact-label">GitHub</div>
+                            <div class="contact-value">github.com/lintangcayy</div>
+                        </div>
+                        <div>
+                            <a href="https://github.com/lintangcayy" target="_blank" rel="noopener"
+                               class="btn btn-outline-ed btn-sm px-3 py-2 fw-medium">
+                                Buka GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom 3: LinkedIn -->
+                <div class="col-12 col-sm-6 col-lg-3 contact-item">
+                    <div class="contact-col-box">
+                        <div>
+                            <div class="contact-label">LinkedIn</div>
+                            <div class="contact-value">linkedin.com/in/lintangcayy</div>
+                        </div>
+                        <div>
+                            <a href="https://www.linkedin.com/in/lintangcayy" target="_blank" rel="noopener"
+                               class="btn btn-outline-ed btn-sm px-3 py-2 fw-medium">
+                                Buka LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Kolom 4: WhatsApp -->
+                <div class="col-12 col-sm-6 col-lg-3 contact-item">
+                    <div class="contact-col-box">
+                        <div>
+                            <div class="contact-label">WhatsApp</div>
+                            <div class="contact-value">Chat Langsung</div>
+                        </div>
+                        <div>
+                            <a href="https://wa.me/6285174268394?text=Halo%20Lintang%2C%20saya%20ingin%20menghubungi%20Anda%20dari%20halaman%20portofolio."
+                               target="_blank" rel="noopener"
+                               class="btn btn-plum btn-sm px-3 py-2 fw-medium action-btn">
+                                Chat WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="py-4 bg-white">
+        <div class="container text-center footer-anim">
+            <p class="small text-muted-ed mb-0">
+                &copy; 2026 <strong class="text-gold">Lintang Cahya Maharani</strong>. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <!-- MODAL DETAIL PROYEK -->
+    <div class="modal fade" id="projectModal" tabindex="-1" aria-labelledby="projectModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <div>
+                        <span class="badge bg-light text-plum border mb-1" id="modalProjectCategory">Kategori</span>
+                        <h5 class="modal-title fw-bold font-editorial text-plum" id="projectModalLabel">Judul Proyek</h5>
+                    </div>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Tutup"></button>
+                </div>
+                <div class="modal-body">
+                    <div class="d-flex justify-content-between align-items-center mb-2">
+                        <span class="small text-muted-ed fw-medium">Dokumentasi Proyek</span>
+                        <span class="badge text-bg-dark px-3 py-2" id="modalPhotoCounter">Foto 1 / 1</span>
+                    </div>
+
+                    <div class="modal-carousel-wrap">
+                        <div id="modalProjectCarousel" class="carousel slide" data-bs-ride="false" data-bs-interval="false">
+                            <div class="carousel-indicators mb-1" id="modalCarouselIndicators"></div>
+                            <div class="carousel-inner" id="modalCarouselInner"></div>
+
+                            <button class="carousel-control-prev" type="button" data-bs-target="#modalProjectCarousel" data-bs-slide="prev" id="modalPrevBtn">
+                                <span class="carousel-arrow-btn" aria-hidden="true"><i class="bi bi-chevron-left"></i></span>
+                                <span class="visually-hidden">Sebelumnya</span>
+                            </button>
+                            <button class="carousel-control-next" type="button" data-bs-target="#modalProjectCarousel" data-bs-slide="next" id="modalNextBtn">
+                                <span class="carousel-arrow-btn" aria-hidden="true"><i class="bi bi-chevron-right"></i></span>
+                                <span class="visually-hidden">Berikutnya</span>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="modal-detail-grid">
+                        <div class="modal-detail-card">
+                            <div class="modal-detail-label"><i class="bi bi-journal-text"></i> Konteks &amp; Latar Belakang</div>
+                            <p class="small text-muted-ed mb-0" id="modalProjectContext"></p>
+                        </div>
+                        <div class="modal-detail-card">
+                            <div class="modal-detail-label"><i class="bi bi-person-check"></i> Peran &amp; Pengerjaan</div>
+                            <p class="small text-muted-ed mb-0" id="modalProjectRole"></p>
+                        </div>
+                        <div class="modal-detail-card">
+                            <div class="modal-detail-label"><i class="bi bi-tools"></i> Tools &amp; Pendekatan</div>
+                            <div class="modal-tools-list" id="modalProjectTools"></div>
+                        </div>
+                        <div class="modal-detail-card">
+                            <div class="modal-detail-label"><i class="bi bi-check2-circle"></i> Hasil / Capaian</div>
+                            <p class="small text-muted-ed mb-0" id="modalProjectOutcome"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-ed btn-sm px-3" data-bs-dismiss="modal">Tutup</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap & GSAP CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+
+    <script>
+        gsap.registerPlugin(ScrollTrigger);
+
+        // Scroll progress
+        gsap.to('#scrollProgressBar', {
+            scaleX: 1,
+            ease: 'none',
+            scrollTrigger: {
+                trigger: document.documentElement,
+                start: 'top top',
+                end: 'bottom bottom',
+                scrub: 0.25
+            }
+        });
+
+        // Hero entrance
+        const heroTl = gsap.timeline({ defaults: { ease: 'power3.out' } });
+        heroTl
+            .from('.navbar-ed', { y: -20, opacity: 0, duration: 0.5 })
+            .from('.hero-anim', { y: 22, opacity: 0, duration: 0.65, stagger: 0.08 }, '-=0.2')
+            .from('.hero-avatar', { scale: 0.92, opacity: 0, duration: 0.75 }, '-=0.45');
+
+        // Deklarasi elemen avatar (wajib ada agar tidak ReferenceError)
+        const avatarRing = document.querySelector('.avatar-ring');
+        const avatarBase = avatarRing ? avatarRing.querySelector('.avatar-base') : null;
+
+        // Scroll reveals
+        gsap.utils.toArray('.section-head').forEach((head) => {
+            gsap.from(head, {
+                scrollTrigger: { trigger: head, start: 'top 85%' },
+                y: 20,
+                opacity: 0,
+                duration: 0.55,
+                ease: 'power2.out'
+            });
+        });
+
+        gsap.from('.bio-item', {
+            scrollTrigger: { trigger: '#bioGrid', start: 'top 82%' },
+            y: 18,
+            opacity: 0,
+            duration: 0.5,
+            stagger: 0.07,
+            ease: 'power2.out'
+        });
+
+        gsap.from('.edu-item', {
+            scrollTrigger: { trigger: '#eduGrid', start: 'top 82%' },
+            y: 18,
+            opacity: 0,
+            duration: 0.5,
+            stagger: 0.08,
+            ease: 'power2.out'
+        });
+
+        gsap.from('.skill-item', {
+            scrollTrigger: { trigger: '#skillsGrid', start: 'top 82%' },
+            y: 20,
+            opacity: 0,
+            duration: 0.55,
+            stagger: 0.1,
+            ease: 'power2.out'
+        });
+
+        gsap.from('.project-item', {
+            scrollTrigger: { trigger: '#projectList', start: 'top 82%' },
+            y: 24,
+            opacity: 0,
+            duration: 0.58,
+            stagger: 0.1,
+            ease: 'power2.out'
+        });
+
+        gsap.from('.contact-item', {
+            scrollTrigger: { trigger: '#contactGrid', start: 'top 84%' },
+            y: 20,
+            opacity: 0,
+            duration: 0.55,
+            stagger: 0.1,
+            ease: 'power2.out'
+        });
+
+        gsap.from('.footer-anim', {
+            scrollTrigger: { trigger: 'footer', start: 'top 95%' },
+            y: 14,
+            opacity: 0,
+            duration: 0.5,
+            ease: 'power2.out'
+        });
+
+        // Parse JSON gambar proyek dengan aman
+        function parseProjectImgs(raw) {
+            if (!raw) return [];
+            try {
+                const parsed = JSON.parse(raw);
+                return Array.isArray(parsed) ? parsed.filter(Boolean) : [];
+            } catch (_) {
+                return [];
+            }
+        }
+
+        // Isi badge jumlah foto di pojok thumbnail kartu proyek
+        document.querySelectorAll('.project-ed-card').forEach((card) => {
+            const thumb = card.querySelector('.project-thumb');
+            const imgs = parseProjectImgs(card.getAttribute('data-imgs'));
+            if (thumb && imgs.length > 1 && !thumb.querySelector('.project-photo-count')) {
+                const countBadge = document.createElement('span');
+                countBadge.className = 'project-photo-count';
+                countBadge.innerHTML = `<i class="bi bi-images"></i> ${imgs.length} foto`;
+                thumb.appendChild(countBadge);
+            }
+        });
+
+        // Modal Proyek + Carousel Panah Samping + Counter Foto + Detail Konteks
+        const projectModal = document.getElementById('projectModal');
+        const modalCarouselEl = document.getElementById('modalProjectCarousel');
+        const modalCarouselInner = document.getElementById('modalCarouselInner');
+        const modalCarouselIndicators = document.getElementById('modalCarouselIndicators');
+        const modalPhotoCounter = document.getElementById('modalPhotoCounter');
+        const modalPrevBtn = document.getElementById('modalPrevBtn');
+        const modalNextBtn = document.getElementById('modalNextBtn');
+        const modalDetailTools = document.getElementById('modalProjectTools');
+
+        let totalModalSlides = 1;
+
+        if (projectModal && modalCarouselEl && modalCarouselInner) {
+            projectModal.addEventListener('show.bs.modal', (event) => {
+                const trigger = event.relatedTarget;
+                if (!trigger) return;
+
+                const title = trigger.getAttribute('data-title') || 'Detail Proyek';
+                const category = trigger.getAttribute('data-category') || 'Project';
+                const context = trigger.getAttribute('data-context') || '-';
+                const role = trigger.getAttribute('data-role') || '-';
+                const outcome = trigger.getAttribute('data-outcome') || '-';
+                const rawTools = trigger.getAttribute('data-tools') || '-';
+
+                document.getElementById('projectModalLabel').textContent = title;
+                document.getElementById('modalProjectCategory').textContent = category;
+                document.getElementById('modalProjectContext').textContent = context;
+                document.getElementById('modalProjectRole').textContent = role;
+                document.getElementById('modalProjectOutcome').textContent = outcome;
+
+                modalDetailTools.innerHTML = '';
+                rawTools
+                    .split(',')
+                    .map((item) => item.trim())
+                    .filter(Boolean)
+                    .forEach((toolName) => {
+                        const chip = document.createElement('span');
+                        chip.className = 'modal-tool-chip';
+                        chip.textContent = toolName;
+                        modalDetailTools.appendChild(chip);
+                    });
+
+                let imgs = parseProjectImgs(trigger.getAttribute('data-imgs'));
+                if (!imgs.length) {
+                    imgs = ['https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80'];
+                }
+
+                totalModalSlides = imgs.length;
+                if (modalPhotoCounter) {
+                    modalPhotoCounter.textContent = `Foto 1 / ${totalModalSlides}`;
+                }
+
+                const hasMultiple = totalModalSlides > 1;
+                if (modalPrevBtn) modalPrevBtn.classList.toggle('d-none', !hasMultiple);
+                if (modalNextBtn) modalNextBtn.classList.toggle('d-none', !hasMultiple);
+
+                modalCarouselInner.innerHTML = '';
+                if (modalCarouselIndicators) modalCarouselIndicators.innerHTML = '';
+
+                imgs.forEach((src, index) => {
+                    const isActive = index === 0 ? 'active' : '';
+
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = `carousel-item ${isActive}`;
+                    itemDiv.innerHTML = `<img src="${src}" onerror="this.onerror=null;this.src='https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=900&q=80'" class="modal-carousel-img" alt="${title} - Gambar ${index + 1}">`;
+                    modalCarouselInner.appendChild(itemDiv);
+
+                    if (modalCarouselIndicators) {
+                        const indicatorBtn = document.createElement('button');
+                        indicatorBtn.type = 'button';
+                        indicatorBtn.setAttribute('data-bs-target', '#modalProjectCarousel');
+                        indicatorBtn.setAttribute('data-bs-slide-to', String(index));
+                        indicatorBtn.setAttribute('aria-label', `Slide ${index + 1}`);
+                        if (index === 0) {
+                            indicatorBtn.className = 'active';
+                            indicatorBtn.setAttribute('aria-current', 'true');
+                        }
+                        modalCarouselIndicators.appendChild(indicatorBtn);
+                    }
+                });
+
+                const carouselInstance = bootstrap.Carousel.getOrCreateInstance(modalCarouselEl, {
+                    interval: false,
+                    ride: false
+                });
+                carouselInstance.to(0);
+            });
+
+            modalCarouselEl.addEventListener('slid.bs.carousel', (event) => {
+                if (modalPhotoCounter) {
+                    modalPhotoCounter.textContent = `Foto ${event.to + 1} / ${totalModalSlides}`;
+                }
+            });
+        }
+
+        // Filter Proyek
+        const filterButtons = document.querySelectorAll('#filterButtons button');
+        const projectItems = document.querySelectorAll('.project-item');
+
+        filterButtons.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterButtons.forEach((b) => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+                const visibleItems = [];
+
+                projectItems.forEach((item) => {
+                    const match = filter === 'all' || item.getAttribute('data-category') === filter;
+                    item.classList.toggle('d-none', !match);
+                    if (match) visibleItems.push(item);
+                });
+
+                gsap.fromTo(visibleItems,
+                    { y: 14, opacity: 0 },
+                    { y: 0, opacity: 1, duration: 0.35, stagger: 0.07, ease: 'power2.out' }
+                );
+            });
+        });
+
+        // Simulasi Form Pesan
+        const hireForm = document.getElementById('hireForm');
+        const formAlert = document.getElementById('formAlert');
+        if (hireForm && formAlert) {
+            hireForm.addEventListener('submit', (e) => {
+                e.preventDefault();
+                formAlert.classList.remove('d-none');
+                gsap.fromTo(formAlert, { opacity: 0, y: -6 }, { opacity: 1, y: 0, duration: 0.25, ease: 'power2.out' });
+                hireForm.reset();
+            });
+        }
+    </script>
+</body>
+</html>
